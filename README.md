@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Perforce Software provides enterprise-scale development tools, including version control, application lifecycle management, agile planning, and static analysis solutions for development teams.
+Perforce Software provides enterprise DevOps tools that enable organizations to manage code, digital assets, testing, data, and infrastructure at scale. Its product portfolio includes the P4 version control platform, IP lifecycle management, autonomous testing, data automation, and infrastructure automation solutions for global development and design teams.
 
 **Areas:** Version Control · Project Management · Automation · DevOps · REST API
 
@@ -195,11 +195,23 @@ Postman and Open Collection request collections.
 - [Perforce Helix Swarm Activity Reviews API](https://apis.io/collections/perforce/postman-perforce-reviews-api/)
 - [Perforce Helix Swarm Activity Version API](https://apis.io/collections/perforce/postman-perforce-version-api/)
 
-#### Governance rules (2)
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Perforce Activity Api Phrasing Overlay](https://apis.io/overlays/perforce/perforce-activity-api-phrasing-overlay/)
+- [Perforce Changes Api Phrasing Overlay](https://apis.io/overlays/perforce/perforce-changes-api-phrasing-overlay/)
+- [Perforce Comments Api Phrasing Overlay](https://apis.io/overlays/perforce/perforce-comments-api-phrasing-overlay/)
+- [Perforce Projects Api Phrasing Overlay](https://apis.io/overlays/perforce/perforce-projects-api-phrasing-overlay/)
+- [Perforce Reviews Api Phrasing Overlay](https://apis.io/overlays/perforce/perforce-reviews-api-phrasing-overlay/)
+- [Perforce Version Api Phrasing Overlay](https://apis.io/overlays/perforce/perforce-version-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Perforce — jsonschema rules](https://apis.io/rules/perforce/perforce-jsonschema-spectral-rules/)
+- [Perforce API Rules](https://apis.io/rules/perforce/perforce-rules/)
 - [Perforce API Rules](https://apis.io/rules/perforce/perforce-spectral-rules/)
 
 #### Security (2)
@@ -236,6 +248,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://www.perforce.com/support/self-service-resources)
 - [Support](https://www.perforce.com/support)
 - [Blog](https://www.perforce.com/blog)
+- [Trust centre](https://trust.perforce.com/)
 - [Terms of service](https://www.perforce.com/terms-use)
 - [Privacy policy](https://www.perforce.com/privacy-policy)
 - [GitHub](https://github.com/perforce)
@@ -243,18 +256,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 63.3 |
-| Contract quality | 59.2 |
+| Discoverability | 56.7 |
+| Contract quality | 66.5 |
 | Contract governance | 13.6 |
-| Operational transparency | 39.5 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 65.5 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 30.4** — agent-ready
+**Agent readiness 35.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -264,7 +277,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -279,8 +292,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/perforce/](https://apis.io/providers/perforce/).
 
